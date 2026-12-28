@@ -1,0 +1,75 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f3ed"><title>Taiwan Family Trip · 2027</title>
+<style>
+:root{--ink:#26334a;--muted:#667085;--paper:#fff8f1;--card:#ffffff;--sage:#e4f4ef;--terra:#ef7d62;--line:#f0e5dc;--pink:#f7b6c8;--peach:#ffd1a8;--yellow:#ffe28a;--blue:#a9d8f5;--purple:#c8b8f2;--green:#b9e3c6}
+*{box-sizing:border-box} body{margin:0;background:linear-gradient(145deg,#fff8f1 0%,#f4f5ff 48%,#f0fbf7 100%);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.5} a{color:inherit} .wrap{max-width:980px;margin:auto;padding:0 16px 100px}
+.hero{margin:0 -16px 20px;min-height:390px;background:linear-gradient(180deg,rgba(14,30,27,.10),rgba(14,30,27,.76)),url('https://ferret-one.akamaized.net/images/641014bd743fb30e37354622/original.jpeg?utime=1757391635') center/cover;display:flex;align-items:end;color:white;padding:30px 22px} .hero-inner{max-width:900px;margin:auto;width:100%} .eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:11px;font-weight:700;opacity:.9} h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(42px,9vw,76px);line-height:.98;margin:12px 0} .hero p{margin:0;color:#f3eee5} .pill{display:inline-block;border:1px solid rgba(255,255,255,.6);border-radius:99px;padding:6px 12px;font-size:12px;margin-top:18px}
+.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 24px} .stat{background:linear-gradient(145deg,#fff 0%,#fff1e8 100%);border:1px solid var(--line);border-radius:16px;padding:14px;box-shadow:0 8px 22px rgba(77,65,110,.06)} .stat b{display:block;font:24px Georgia,serif} .stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.section-title{font:26px Georgia,serif;margin:28px 0 12px} .day-nav{display:flex;gap:8px;overflow-x:auto;padding:3px 0 12px;scrollbar-width:none;position:sticky;top:0;background:var(--paper);z-index:5} .day-nav button{flex:0 0 auto;border:1px solid var(--line);background:var(--card);border-radius:99px;padding:10px 14px;color:var(--ink);font-weight:650} .day-nav button.active{background:linear-gradient(120deg,#6b7de8,#a66bd6);color:white;border-color:transparent;box-shadow:0 5px 14px rgba(107,125,232,.25)}
+.day-card{background:var(--card);border:1px solid #eee4ed;border-radius:22px;overflow:hidden;margin:14px 0;box-shadow:0 12px 30px rgba(78,67,120,.09)} .day-card[hidden]{display:none} .day-photo{height:190px;background-size:cover;background-position:center;position:relative} .day-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,25,22,.5),transparent 60%)} .day-head{position:absolute;z-index:1;bottom:16px;left:18px;color:#fff} .day-head small{text-transform:uppercase;letter-spacing:.14em;font-size:10px;font-weight:700} .day-head h2{font:30px Georgia,serif;margin:3px 0} .day-head p{font-size:12px;margin:0;opacity:.92} .day-body{padding:16px 18px 20px} .timeline{display:grid;grid-template-columns:100px 1fr;gap:13px;padding:13px 0;border-bottom:1px solid var(--line)} .timeline:last-child{border:0} .time{font-size:11px;font-weight:800;color:#8a62c7;letter-spacing:.01em} .activity{font-weight:700;font-size:14px} .note{font-size:12px;color:var(--muted);margin-top:3px;white-space:pre-line} .tag{display:inline-block;margin-top:6px;padding:3px 8px;border-radius:99px;background:#edf2eb;color:#4e6654;font-size:10px;font-weight:700}
+.info{background:linear-gradient(135deg,#e8f5ff 0%,#f7edff 55%,#fff0e8 100%);border:1px solid #e8e0f0;border-radius:18px;padding:17px;margin:22px 0} .info h3{font:21px Georgia,serif;margin:0 0 8px} .info p{margin:5px 0;font-size:13px;color:#4d5b52} .checklist{display:grid;grid-template-columns:1fr 1fr;gap:8px} .check{display:flex;gap:8px;align-items:center;background:rgba(255,255,255,.85);padding:10px;border-radius:10px;font-size:12px;border:1px solid #e9e1f1} .check input{accent-color:#8b6bd6;width:16px;height:16px} .foot{text-align:center;color:var(--muted);font-size:11px;padding:26px 0} .mobile-hint{font-size:12px;color:var(--muted);margin:0 0 8px}
+@media(min-width:700px){.wrap{padding:0 24px 80px}.hero{margin-left:-24px;margin-right:-24px;padding:42px}.day-photo{height:240px}.day-body{padding:18px 26px}.timeline{grid-template-columns:130px 1fr}}
+
+.countdown{background:linear-gradient(120deg,#ff8e72 0%,#f6b65d 34%,#9c83e8 72%,#6cbfc1 100%);color:#fff;border-radius:22px;padding:18px;margin:18px 0 24px;box-shadow:0 12px 28px rgba(151,112,170,.2)}
+.countdown-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.countdown h2{font:24px Georgia,serif;margin:0}
+.countdown .sub{font-size:11px;opacity:.9;margin-top:3px}
+.count-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:15px}
+.count-unit{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.28);border-radius:13px;text-align:center;padding:11px 4px;backdrop-filter:blur(5px)}
+.count-unit b{display:block;font:26px Georgia,serif;line-height:1.1}
+.count-unit span{display:block;font-size:9px;text-transform:uppercase;letter-spacing:.12em;margin-top:5px}
+@media(max-width:390px){.count-unit b{font-size:22px}.countdown{padding:15px}}
+</style></head><body><main class="wrap">
+<header class="hero"><div class="hero-inner"><div class="eyebrow">A little family adventure · Taiwan</div><h1>Taiwan<br>2027</h1><p>Seven days of city lights, mountain air & little memories.</p><span class="pill">JANUARY 19 — 25, 2027</span></div></header>
+<div class="summary"><div class="stat"><b>7 days</b><span>Trip duration</span></div><div class="stat"><b>6 nights</b><span>New World Hotel</span></div><div class="stat"><b>Jan 19</b><span>Arrival day</span></div></div>
+
+<section class="info"><h3>Stay details</h3><p><b>New World Hotel</b> · Taipei</p><p>No. 141, Kunming St, Wanhua District, Taipei City, Taiwan 108</p><p>Check-in: Jan 19 · Check-out: Jan 25</p><p>Confirmation: 1755236725 / 1755851262</p></section>
+<section class="info"><h3>Flight details</h3><p><b>Outbound · Tue, Jan 19</b> — MNL → TPE · Philippine Airlines PR 890 · Terminal 1 · 06:45 AM departure / 09:00 AM arrival</p><p><b>Return · Mon, Jan 25</b> — TPE → MNL · Philippine Airlines PR 891 · Terminal 1 · 10:10 AM departure / 12:40 PM arrival</p></section>
+<section class="countdown" aria-label="Trip countdown">
+  <div class="countdown-top"><div><h2>Counting down to Taiwan ✈️</h2><div class="sub" id="count-label">Your family adventure begins soon</div></div><div style="font-size:27px">🌈</div></div>
+  <div class="count-grid">
+    <div class="count-unit"><b id="cd-days">--</b><span>Days</span></div>
+    <div class="count-unit"><b id="cd-hours">--</b><span>Hours</span></div>
+    <div class="count-unit"><b id="cd-mins">--</b><span>Minutes</span></div>
+    <div class="count-unit"><b id="cd-secs">--</b><span>Seconds</span></div>
+  </div>
+</section>
+<h2 class="section-title">Your daily plan</h2><p class="mobile-hint">Swipe the day tabs to explore. Tap a day to jump to its plan.</p><nav class="day-nav" id="nav"></nav><section id="days"></section>
+
+<section class="info"><h3>Airport checklist</h3><div class="checklist"><label class="check"><input type="checkbox"> Passports</label><label class="check"><input type="checkbox"> Travel insurance</label><label class="check"><input type="checkbox"> Travel Tax (Manila → Taipei)</label><label class="check"><input type="checkbox"> eTravel (Philippines departure)</label><label class="check"><input type="checkbox"> Taiwan Arrival Card</label><label class="check"><input type="checkbox"> Company ID</label><label class="check"><input type="checkbox"> COE</label><label class="check"><input type="checkbox"> Statement of account</label><label class="check"><input type="checkbox"> Booking details</label></div><p style="margin-top:12px">Checklist items are based on the workbook. Tick them as you prepare.</p></section>
+<p class="foot">Made for slow mornings, full days & family memories · Taiwan 2027</p>
+</main><script>
+
+const tripStart = new Date('2027-01-19T00:00:00+08:00').getTime();
+function updateCountdown(){
+ const diff = tripStart - Date.now();
+ const label = document.getElementById('count-label');
+ if(diff <= 0){
+   document.getElementById('cd-days').textContent='🎉';
+   document.getElementById('cd-hours').textContent='0';
+   document.getElementById('cd-mins').textContent='0';
+   document.getElementById('cd-secs').textContent='0';
+   label.textContent='Taiwan adventure time!';
+   return;
+ }
+ const daysLeft=Math.floor(diff/86400000);
+ const hoursLeft=Math.floor((diff%86400000)/3600000);
+ const minsLeft=Math.floor((diff%3600000)/60000);
+ const secsLeft=Math.floor((diff%60000)/1000);
+ document.getElementById('cd-days').textContent=daysLeft;
+ document.getElementById('cd-hours').textContent=String(hoursLeft).padStart(2,'0');
+ document.getElementById('cd-mins').textContent=String(minsLeft).padStart(2,'0');
+ document.getElementById('cd-secs').textContent=String(secsLeft).padStart(2,'0');
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+const days=[{"n": "01", "date": "Tue, Jan 19", "theme": "Arrival & old Taipei", "area": "Taipei · Wanhua · Ximending", "photo": "https://cdn.tatlerasia.com/tatlerasia/i/2024/05/21163340-%E6%88%AA%E5%9C%96-2024-05-21-%E4%B8%8B%E5%8D%8843240_cover_1599x1060.jpg", "items": [["09:00 AM", "Arrive in Taiwan", "Pick up Klook activities; lunch at the airport."], ["12:00 NN", "Van transfer", "Driver/contact noted in workbook: Jena Dee."], ["01:00 PM", "Drop off luggage", "New World Hotel."], ["01:30–02:15 PM", "Dihua Street & Dadaocheng", "Include Dadaocheng Visitor Center."], ["02:30–03:05 PM", "Longshan Temple", ""], ["03:05–03:30 PM", "Bopiliao Historic Block", ""], ["03:40–04:00 PM", "Rainbow Road & The Red House", "Ximending."], ["04:00 PM", "Hotel check-in", ""], ["Afternoon / dinner", "Ichiran", "Dinner timing not specified."]]}, {"n": "02", "date": "Wed, Jan 20", "theme": "Yangmingshan & North Coast", "area": "Qingtiangang · Yehliu · Shifen · Jiufen", "photo": "https://res.klook.com/images/w_1200%2Ch_630%2Cc_fill%2Cq_65/w_80%2Cx_15%2Cy_15%2Cg_south_west%2Cl_Klook_water_br_trans_yhcmh3/activities/dduiyndnevofs63ftt1s/A%20day%20trip%20to%20Yangmingshan%20Zhuzihu%2C%20Beitou%20Thermal%20Valley%2C%20Qingtiangang%2C%20and%20Yehliu..jpg", "items": [["09:00 AM", "Hotel pick-up / tour call time", "Yangmingshan with North Coast tour."], ["Day tour", "Qingtiangang Grassland", ""], ["Day tour", "Tiaoshi Bus Stop", ""], ["Day tour", "Yehliu Geopark", "Entrance noted as covered by Fun Pass."], ["Day tour", "Shifen Waterfalls & lantern experience", "Pingxi Four Color Sky Lantern experience with a set of wishing stickers."], ["Day tour", "Jiufen Old Street", "Jiufen red lantern and A-po’s Taro Balls noted as covered by Fun Pass."], ["07:00 PM onwards", "Dinner at Ximending Night Market", ""], ["08:00 PM", "Chiang Kai-shek Memorial Hall", "Night view. Workbook places this after the 7 PM dinner entry; confirm actual sequence."]]}, {"n": "03", "date": "Thu, Jan 21", "theme": "Zoo, gondola & city views", "area": "Taipei Zoo · Maokong · Taipei 101", "photo": "https://media.triple.guide/triple-cms/q_70%2Cf_auto/9615ee6a-dfa0-4281-a1f7-7aae3ac148e5", "items": [["07:00 AM", "Call time / leave hotel", "DIY day."], ["08:00–11:00 AM", "Taipei Zoo", "Ticket noted as covered by Fun Pass."], ["11:00 AM–12:00 NN", "Lunch", ""], ["12:00 NN–02:00 PM", "Maokong Gondola", "Ticket noted as covered by Fun Pass."], ["03:00–05:00 PM", "National Museum", "Ticket noted as covered by Fun Pass."], ["05:00–06:30 PM", "Taipei 101", "Sunset view; ticket noted as covered by Fun Pass."], ["Dinner", "Free night · Raohe Night Market", ""]]}, {"n": "04", "date": "Fri, Jan 22", "theme": "Beitou, Tamsui & Miramar", "area": "Beitou · Tamsui · Miramar", "photo": "https://mindtrip.ai/cdn-cgi/image/format%3Dwebp%2Cw%3D720/https%3A/images.mindtrip.ai/attractions/449e/4be6/f7cb/e56f/2408/9425/38cf/59c3", "items": [["07:00 AM", "Call time / leave hotel", "DIY day."], ["08:00 AM–12:00 NN", "Beitou sightseeing", "Xinbeitou Historic Center, Beitou Park, Beitou Public Library, Beitou Hot Spring Museum (Fun Pass), Thermal Valley, and Marshal Zen Garden beauty foot-bath experience (taxi; activity noted as Fun Pass)."], ["12:00–01:00 PM", "Lunch", ""], ["03:00 PM onwards", "Tamsui Fisherman’s Wharf", "Fort San Domingo (Fun Pass), Tamsui Old Street, Fisherman’s Wharf and Lovers’ Bridge."], ["Dinner", "Tamsui", "Shilin Night Market is listed as an alternative if Tamsui Old Street is not enough for dinner."], ["06:30 PM", "Miramar Ferris Wheel", "Listed after Tamsui; allow for travel time and check operating hours before the day."]]}, {"n": "05", "date": "Sat, Jan 23", "theme": "Wulai & sightseeing bus", "area": "Wulai · Taipei", "photo": "https://cdn.download.ams.birds.cornell.edu/api/v2/asset/647065762/640", "items": [["07:00 AM", "Call time", "DIY day."], ["08:30 AM–02:00 PM", "Wulai", "Wulai Old Street, Wulai Log Cart, Wulai Waterfalls, Wulai Cable Car and Yun Hsien Resort."], ["03:00 PM onwards", "Sightseeing bus", "Blue Route first, then Red Route."], ["Dinner", "Free night · Ningxia Night Market", ""], ["After dinner", "Back to Taipei Main Station", ""]]}, {"n": "06", "date": "Sun, Jan 24", "theme": "Free day", "area": "Taipei", "photo": "https://ferret-one.akamaized.net/images/641014bd743fb30e37354622/original.jpeg?utime=1757391635", "items": [["All day", "Free day", "Keep this day flexible for rest, shopping or revisiting a favourite spot."]]}, {"n": "07", "date": "Mon, Jan 25", "theme": "Fly home", "area": "Taipei → Manila", "photo": "https://ethanadventures.tw/uploads/2026/02/12/6ab57fa464669ca9335e3b4aedea70cd.webp", "items": [["06:30 AM", "Leave hotel", "Going to Manila."], ["10:10 AM", "Flight TPE → MNL", "Philippine Airlines PR 891; scheduled arrival 12:40 PM."]]}];
+const nav=document.getElementById('nav'), root=document.getElementById('days');
+days.forEach((d,i)=>{
+ const b=document.createElement('button');b.textContent='DAY '+d.n;b.className=i===0?'active':'';b.onclick=()=>show(i);nav.appendChild(b);
+ const card=document.createElement('article');card.className='day-card';card.hidden=i!==0;card.id='day'+i;
+ card.innerHTML=`<div class="day-photo" style="background-image:url(${d.photo})"><div class="day-head"><small>${d.date} · DAY ${d.n}</small><h2>${d.theme}</h2><p>${d.area}</p></div></div><div class="day-body">${d.items.map(x=>`<div class="timeline"><div class="time">${x[0]}</div><div><div class="activity">${x[1]}</div>${x[2]?`<div class="note">${x[2]}</div>`:''}</div></div>`).join('')}</div>`;
+ root.appendChild(card);
+});
+function show(i){document.querySelectorAll('.day-card').forEach((c,j)=>c.hidden=j!==i);document.querySelectorAll('.day-nav button').forEach((b,j)=>b.classList.toggle('active',j===i));document.getElementById('day'+i).scrollIntoView({behavior:'smooth',block:'start'})}
+</script></body></html>
